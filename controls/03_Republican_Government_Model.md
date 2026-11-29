@@ -3,7 +3,7 @@ publish_scope: canonical
 doc_id: nbbf-03
 title: Republican Government Model
 slug: republican-government-model
-version: v1.0.3
+version: v1.1.0
 status: canonical
 framework: NBBF
 parent: nbbf-00
@@ -16,7 +16,7 @@ supersedes: null
 03_Republican_Government_Model
 Node-Based Budget Framework (NBBF)
 
-Version: 1.0.3
+Version: 1.1.0
 Status: Authoritative Control Document
 Classification: Canonical
 Scope: Republican-government application of NBBF to taxpayer-funded
@@ -35,6 +35,9 @@ operating doctrine. NBBF-CWC #28 reconciled live-status cross-references
 for CONTROLs 04, 09, and 11 without changing republican operating doctrine.
 NBBF-CWC #30 reconciled live-status cross-references for CONTROL 12
 without changing republican operating doctrine.
+NBBF-CWC #44 added Section 12A, Budget Priority Order, mirroring AGCL
+amendment AMD-003 (RuntimeRepublic/AGCL-Control-Documents,
+plan/00_Master_Framework.md), without renumbering existing sections.
 Metadata describes authority. Metadata does not
 independently create authority.
 
@@ -344,6 +347,34 @@ Local control does not exempt a jurisdiction from:
 • The accountability principles of this CONTROL and CONTROL 00
 
 Local control is not secrecy, unaccountable discretion, or hidden authority.
+
+==================================================
+12A. BUDGET PRIORITY ORDER
+==================================================
+
+Budgets are built from the family up, not from the national government down.
+The order of priority is:
+
+1. Family. The household budget comes first.
+2. Local. A local jurisdiction budgets only what families cannot reasonably
+   do for themselves.
+3. State. A state budgets only what local jurisdictions cannot reasonably do.
+4. National. The national government budgets only its enumerated powers.
+
+Rules:
+
+• P1 — Lower level first. Every Node at a higher level SHALL state, in its
+  decision package (CONTROL 10), why the need cannot be met at a lower level.
+• P2 — No unfunded mandates downward. A higher level SHALL NOT impose a cost
+  on a lower level or a household without funding it.
+• P3 — Supremacy is limited to enumerated powers. Federal supremacy reaches
+  only laws made in pursuance of the Constitution (Art. VI, cl. 2); powers not
+  delegated are reserved to the States or the people (Amendment X).
+• P4 — Public order of claims. Each household's real order of claims SHALL be
+  measurable from its own records and visible to that household.
+
+Source: AGCL AMD-003, plan/00_Master_Framework.md, "Budget Priority Order"
+(2026-11-29).
 
 ==================================================
 13. NO HIDDEN AUTHORITY
